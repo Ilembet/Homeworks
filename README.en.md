@@ -56,6 +56,12 @@ Hands-on practice of the skills learned during the course. Each folder is a sepa
 | 20 | [Host Protection](./Host%20Protection) | Home directory encryption with eCryptfs, partition encryption with LUKS, AppArmor profile experiment |
 | 21 | [Network Protection](./Network%20Protection) | Detecting nmap scans with Suricata, blocking SSH password brute force with Fail2Ban |
 
+### Version control
+
+| # | Assignment | Description |
+|---|---|---|
+| 22 | [Version Control Systems](./Version%20Control%20Systems) | Git from scratch: repository creation, file states (status/diff/staged), .gitignore, deleting and moving files, git log |
+
 ---
 
 ## 🛠 Technologies Used
