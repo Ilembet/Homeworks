@@ -63,7 +63,14 @@ Thumbs.db
 *.log
 ```
 
-`terraform/.gitignore` (from github/gitignore/Terraform.gitignore) ignores the `.terraform` working directories, state files `*.tfstate`, variable files `*.tfvars` (which often hold secrets), crash logs and Terraform override files.
+`terraform/.gitignore` (from github/gitignore/Terraform.gitignore) — the patterns decoded by gitignore syntax:
+
+- `**/.terraform/*` — everything inside any directory named `.terraform`, at any nesting level;
+- `*.tfstate` — every file whose name ends with `.tfstate`;
+- `*.tfstate.*` — every file whose name contains `.tfstate.` followed by any text;
+- `crash.log` — a file named exactly `crash.log` (exact match);
+- `*.tfvars` — every file whose name ends with `.tfvars`;
+- `override.tf` — a file named exactly `override.tf` (exact match).
 
 ```bash
 git add .
