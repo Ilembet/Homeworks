@@ -3,7 +3,7 @@
 [English version](README_EN.md)
 
 > Результат работы — отдельный репозиторий курса: **https://github.com/Ilembet/devops-netology**
-> Здесь описан ход выполнения.
+> Здесь описан ход выполнения, скриншоты — из рабочего терминала Git Bash.
 
 Задание выполнено в **Git Bash на Windows**. Цель — подготовить репозиторий к работе и отработать сохранение, перемещение и удаление файлов в системе контроля версий.
 
@@ -23,6 +23,10 @@ git config --global user.email "email@example.com"
 git status
 ```
 
+![Создание репозитория на GitHub](img/01-create-repo.png)
+
+![Клонирование и настройка Git](img/02-clone-config.png)
+
 Далее отработаны состояния файла на примере `README.md`:
 
 ```bash
@@ -38,6 +42,10 @@ git diff --staged     # показывает застейдженные изме
 git commit -m "First commit"
 git status            # working tree clean
 ```
+
+![Состояния файла: Modified → Staged](img/03-first-commit-states.png)
+
+![Первый коммит](img/04-first-commit.png)
 
 Ключевой вывод: `git diff` сравнивает **рабочий каталог с индексом**, а `git diff --staged` — **индекс с последним коммитом**.
 
@@ -61,6 +69,8 @@ Thumbs.db
 git add .
 git commit -m "Added gitignore"
 ```
+
+![Добавление .gitignore и второй коммит](img/05-gitignore.png)
 
 ---
 
@@ -104,5 +114,7 @@ Added gitignore
 First commit
 Initial commit        ← создан GitHub при инициализации репозитория
 ```
+
+![Удаление и перемещение файлов, итоговый git log и push](img/06-delete-move-log.png)
 
 **Итог:** репозиторий подготовлен к работе, отработаны все четыре операции — создание, изменение, удаление и перемещение файлов под контролем версий. Готовый репозиторий: **https://github.com/Ilembet/devops-netology**.

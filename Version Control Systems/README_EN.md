@@ -3,7 +3,7 @@
 [Русская версия](README.md)
 
 > The deliverable is a separate course repository: **https://github.com/Ilembet/devops-netology**
-> This file documents the process.
+> This file documents the process; the screenshots are from the working Git Bash terminal.
 
 The homework was done in **Git Bash on Windows**. The goal is to prepare a repository for work and practise saving, moving and deleting files under version control.
 
@@ -23,6 +23,10 @@ git config --global user.email "email@example.com"
 git status
 ```
 
+![Creating the repository on GitHub](img/01-create-repo.png)
+
+![Cloning and configuring Git](img/02-clone-config.png)
+
 Then the file states were practised on `README.md`:
 
 ```bash
@@ -38,6 +42,10 @@ git diff --staged     # shows staged changes
 git commit -m "First commit"
 git status            # working tree clean
 ```
+
+![File states: Modified → Staged](img/03-first-commit-states.png)
+
+![First commit](img/04-first-commit.png)
 
 Key takeaway: `git diff` compares the **working directory with the index**, while `git diff --staged` compares the **index with the last commit**.
 
@@ -61,6 +69,8 @@ Thumbs.db
 git add .
 git commit -m "Added gitignore"
 ```
+
+![Adding .gitignore and the second commit](img/05-gitignore.png)
 
 ---
 
@@ -104,5 +114,7 @@ Added gitignore
 First commit
 Initial commit        ← created by GitHub when the repository was initialized
 ```
+
+![Deleting and moving files, final git log and push](img/06-delete-move-log.png)
 
 **Result:** the repository is ready for work, and all four operations — creating, modifying, deleting and moving files under version control — have been practised. The repository: **https://github.com/Ilembet/devops-netology**.
